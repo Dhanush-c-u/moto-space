@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Moto Space</title>
+<link rel="stylesheet" href="css/style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav>
+  <div class="logo">MOTO<span>.</span>SPACE</div>
+  <ul class="nav-links">
+    <li><a href="#content">Content</a></li>
+    <li><a href="#featured">About</a></li>
+    <li><a href="#socials">Follow</a></li>
+    <li><a href="#join" class="nav-cta">Join Us</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger">&#9776;</button>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-tag">🏍️ Welcome to the Ride</div>
+    <h1>BORN<br>TO <span class="accent">RIDE</span><br><span class="orange">BUILT</span><br>TO SHARE</h1>
+    <p class="hero-sub">Your ultimate destination for motorcycle culture — bikes, builds, gear, and the open road. We live for the throttle.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('content').scrollIntoView({behavior:'smooth'})">Explore Content</button>
+      <button class="btn-outline" onclick="document.getElementById('socials').scrollIntoView({behavior:'smooth'})">Follow Us</button>
+    </div>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><span>50K+</span><p>Followers</p></div>
+      <div class="hero-stat"><span>300+</span><p>Posts</p></div>
+      <div class="hero-stat"><span>12+</span><p>Ride Events</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="content">
+  <div class="section-label">What We Cover</div>
+  <h2 class="section-title">CONTENT THAT<br>HITS DIFFERENT</h2>
+  <p class="section-sub">From wrenching to riding, we bring the full moto experience to your feed.</p>
+  <div class="content-grid reveal">
+    <div class="content-card"><div class="card-num">01</div><div class="card-icon">🔥</div><div class="card-tag">Weekly</div><div class="card-title">Bike of the Week</div><div class="card-desc">In-depth spotlight on the most iconic and badass machines on the planet.</div></div>
+    <div class="content-card"><div class="card-num">02</div><div class="card-icon">🗺️</div><div class="card-tag">Series</div><div class="card-title">Ride Diaries</div><div class="card-desc">Road trip vlogs and reels — because some stories can only be told at speed.</div></div>
+    <div class="content-card"><div class="card-num">03</div><div class="card-icon">🔧</div><div class="card-tag">Every Monday</div><div class="card-title">Mod Monday</div><div class="card-desc">Custom builds, crazy mods, and the people pushing motorcycle design to the limit.</div></div>
+    <div class="content-card"><div class="card-num">04</div><div class="card-icon">⚙️</div><div class="card-tag">Every Tuesday</div><div class="card-title">Tech Tuesdays</div><div class="card-desc">Maintenance guides, gear reviews, and tips for riders at every level.</div></div>
+    <div class="content-card"><div class="card-num">05</div><div class="card-icon">⚡</div><div class="card-tag">Versus</div><div class="card-title">Head-to-Head</div><div class="card-desc">Honest bike comparisons — we let the specs and the streets decide the winner.</div></div>
+    <div class="content-card"><div class="card-num">06</div><div class="card-icon">🏁</div><div class="card-tag">Community</div><div class="card-title">Group Rides</div><div class="card-desc">Ride announcements, recaps, and a tribe of riders who live for the journey.</div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="featured" id="featured">
+  <div class="featured-inner">
+    <div class="featured-text reveal">
+      <div class="section-label">About Moto Space</div>
+      <h2 class="section-title">MORE THAN<br>A PAGE —<br>A MOVEMENT</h2>
+      <p class="about-text">Moto Space isn't just another motorcycle account. We're a community built around passion, horsepower, and the freedom of the open road. Whether you're a weekend cruiser or a track-day warrior — this is your space.</p>
+      <div class="badge-row">
+        <span class="badge">🏍️ All Bikes Welcome</span>
+        <span class="badge">🌏 Pan-India Community</span>
+        <span class="badge">🎥 Real Riders</span>
+        <span class="badge">⚡ Weekly Content</span>
+      </div>
+    </div>
+    <div class="featured-visual reveal">
+      <div class="featured-box">🏍️<div class="featured-accent"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="socials" id="socials">
+  <div class="section-label">Find Us On</div>
+  <h2 class="section-title">FOLLOW THE RIDE</h2>
+  <div class="socials-grid reveal">
+    <div class="social-card"><div class="social-icon">📸</div><div class="social-name">Instagram</div><div class="social-handle">@moto.space</div><div class="social-desc">Daily ride shots, reels and stories from the community.</div></div>
+    <div class="social-card"><div class="social-icon">▶️</div><div class="social-name">YouTube</div><div class="social-handle">Moto Space</div><div class="social-desc">Long-form ride vlogs, reviews and build breakdowns.</div></div>
+    <div class="social-card"><div class="social-icon">💬</div><div class="social-name">WhatsApp</div><div class="social-handle">Community Group</div><div class="social-desc">Join 1000+ riders in our exclusive community channel.</div></div>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="join-content">
+    <h2>JOIN THE<br><em>MOTO TRIBE</em></h2>
+    <p>Get weekly ride alerts, exclusive content drops, and community event invites. No spam. Just fuel.</p>
+    <div class="join-input-row">
+      <input type="email" id="emailInput" class="join-input" placeholder="your@email.com" />
+      <button class="join-btn" id="subscribeBtn">Subscribe</button>
+    </div>
+    <p id="formMessage" class="form-message"></p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">MOTO<span>.</span>SPACE</div>
+  <p>© 2026 Moto Space. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Contact</a>
+    <a href="#">Collab</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
